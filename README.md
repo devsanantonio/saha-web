@@ -24,7 +24,7 @@ npm run preview    # build + run the real Worker locally with wrangler
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/deploy.yml`: typecheck, test, build, then `wrangler deploy` as the `saha-website` Worker. Pull requests run the checks without deploying.
+Pushing to `main` runs `.github/workflows/deploy.yml`: typecheck, test, build, then `wrangler deploy` as the `website` Worker (https://website.sahasatx.workers.dev). Pull requests run the checks without deploying.
 
 Repo settings it needs:
 
